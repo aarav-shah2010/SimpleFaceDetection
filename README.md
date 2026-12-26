@@ -1,11 +1,12 @@
-## Wrote this really quickly, but it detects faces in the webcam using the cv2 python module.
+# SimpleFaceDetection
 
-## Install Requirements and dowload repository
-`python3 -m pip install opencv-python && git clone https://github.com/bigpecks/SimpleFaceDetection.git && cd SimpleFaceDetection`
+A quick Python webcam face detection script (`facedetection.py`) using OpenCV (`cv2`).
 
-## To Run
-`python3 facedetection.py`
+## Run locally
 
-## TODO:
-  ### Make the little label thingy look more pleasing.
+```bash
+pip install opencv-python
+python facedetection.py
+```
 
+> Archived early project (2022).
